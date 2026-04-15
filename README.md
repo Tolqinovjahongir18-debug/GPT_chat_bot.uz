@@ -19,3 +19,8 @@ GPT_chat_bot.uz — bu sun'iy intellekt (GPT) imkoniyatlaridan foydalangan holda
 1. Repozitoriyani yuklab oling:
 ```bash
 git clone [https://github.com/Tolqinovjahongir18-debug/Alfa_AI_bot.git](https://github.com/Tolqinovjahongir18-debug/Alfa_AI_bot.git)
+
+
+
+
+⚠️ Eslatma: Loyihani ishga tushirishdan oldin .env.example faylidan nusxa olib, .env faylini yarating va kerakli API kalitlarini kiriting.
